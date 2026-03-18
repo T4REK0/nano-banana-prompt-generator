@@ -29,4 +29,9 @@ git clone https://github.com/T4REK0/nano-banana-prompt-generator
 cd nano-banana-prompt-generator
 
 # Make the script executable
-chmod +x nano_banana_prompt_generator.py
+python image_prompt_generator.py --idea "your idea here"
+
+EXAMPLES:
+────────────────────────────────────────────────────────────
+python image_prompt_generator.py --idea "picture of sky look real"
+
