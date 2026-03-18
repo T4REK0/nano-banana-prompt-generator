@@ -1,0 +1,388 @@
+============================================================
+NANO BANANA IMAGE PROMPT GENERATOR - COMPLETE TUTORIAL
+============================================================
+
+Author: Your Name
+GitHub: https://github.com/T4REK0/nano-banana-prompt-generator
+Version: 2.0.0
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TABLE OF CONTENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. WHAT IS THIS SCRIPT?
+2. INSTALLATION
+3. BASIC USAGE
+4. COMMAND LINE OPTIONS
+5. INTERACTIVE MODE
+6. REAL-WORLD EXAMPLES
+7. OUTPUT FILES
+8. TIPS FOR BEST RESULTS
+9. TROUBLESHOOTING
+10. ADVANCED CUSTOMIZATION
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. WHAT IS THIS SCRIPT?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This script takes SIMPLE ideas like "picture of sky look real" and turns them into 
+DETAILED, PROFESSIONAL prompts for Nano Banana 2 and Pro image generation models.
+
+Example:
+┌────────────────────┐      ┌────────────────────────────────────────────┐
+│ Your simple idea:  │  →   │ Generated professional prompt:             │
+│ "picture of sky    │      │ "dramatic sky with wispy clouds, 8k,       │
+│  look real"        │      │  photorealistic, golden hour lighting,     │
+└────────────────────┘      │  National Geographic quality..."          │
+                            └────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. INSTALLATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: Download both files
+└── image_prompt_generator.py (main script)
+└── tutorial.txt (this file)
+
+STEP 2: Make sure you have Python 3.7+ installed
+└── Check with: python --version
+
+STEP 3: No additional packages needed! Uses only standard library
+
+STEP 4: Make the script executable (Linux/Mac)
+└── chmod +x image_prompt_generator.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. BASIC USAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The simplest way to use the script:
+
+────────────────────────────────────────────────────────────
+COMMAND:
+python image_prompt_generator.py --idea "your idea here"
+
+EXAMPLES:
+────────────────────────────────────────────────────────────
+python image_prompt_generator.py --idea "picture of sky look real"
+
+python image_prompt_generator.py --idea "beautiful sunset at beach"
+
+python image_prompt_generator.py --idea "cute cat sleeping on sofa"
+
+python image_prompt_generator.py --idea "futuristic city with neon lights"
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. COMMAND LINE OPTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Full command syntax:
+────────────────────────────────────────────────────────────
+python image_prompt_generator.py [OPTIONS]
+
+OPTIONS:
+─────────
+--idea TEXT        Your simple idea (required for non-interactive mode)
+                   Example: --idea "mountain lake reflection"
+
+--model TYPE       Choose model: nano2 OR pro (default: pro)
+                   Example: --model nano2
+
+--style STYLE      Choose style: photography, artistic, OR cinematic
+                   Example: --style cinematic
+
+--mood MOOD        Set atmosphere: serene, dramatic, mysterious, romantic
+                   Example: --mood dramatic
+
+--output FILENAME  Save results to custom filename
+                   Example: --output my_sunset_prompt
+
+--interactive      Run in interactive mode (best for beginners)
+                   Example: --interactive
+
+--help             Show this help message
+────────────────────────────────────────────────────────────
+
+COMPLETE EXAMPLES:
+────────────────────────────────────────────────────────────
+# Basic with specific model
+python image_prompt_generator.py --idea "dragon in fantasy forest" --model pro
+
+# Cinematic style with dramatic mood
+python image_prompt_generator.py --idea "space battle" --style cinematic --mood dramatic
+
+# Save to specific file
+python image_prompt_generator.py --idea "portrait of elderly man" --output old_man
+
+# Nano Banana 2 optimized
+python image_prompt_generator.py --idea "flower garden" --model nano2
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. INTERACTIVE MODE (RECOMMENDED FOR BEGINNERS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Interactive mode guides you through the process step by step:
+
+────────────────────────────────────────────────────────────
+COMMAND:
+python image_prompt_generator.py --interactive
+
+WHAT HAPPENS:
+────────────
+1. Script asks for your idea
+2. Asks for style preference (photography/artistic/cinematic)
+3. Asks for mood (serene/dramatic/mysterious/romantic)
+4. Asks for lighting preference (optional)
+5. Generates and shows the detailed prompt
+6. Asks if you want to save it
+7. Option to create another prompt
+
+BENEFITS:
+────────
+• No need to remember command line options
+• See real-time customization
+• Learn what different options do
+• Perfect for experimenting
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. REAL-WORLD EXAMPLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Here are examples of simple ideas and what the script generates:
+
+────────────────────────────────────────────────────────────
+EXAMPLE 1: Nature Photography
+────────────────────────────────────────────────────────────
+INPUT:
+python image_prompt_generator.py --idea "waterfall in forest" --style photography
+
+OUTPUT (your prompt will vary slightly):
+"majestic waterfall with misty spray, 8k resolution, highly detailed, 
+photorealistic, National Geographic quality, landscape photography, 
+golden hour lighting, rule of thirds, vibrant colors, serene atmosphere, 
+24-70mm lens, intricate details, sharp textures, optimized for Nano Banana Pro"
+
+────────────────────────────────────────────────────────────
+EXAMPLE 2: Portrait
+────────────────────────────────────────────────────────────
+INPUT:
+python image_prompt_generator.py --idea "beautiful woman with flowers" --style artistic --mood romantic
+
+OUTPUT:
+"elegant portrait with soft features, masterpiece, ultra HD, digital art, 
+soft diffused light, shallow depth of field, warm tones, romantic atmosphere, 
+85mm lens, f/2.8 aperture, perfect exposure, crisp clarity, optimized for 
+Nano Banana Pro"
+
+────────────────────────────────────────────────────────────
+EXAMPLE 3: Fantasy/Cinematic
+────────────────────────────────────────────────────────────
+INPUT:
+python image_prompt_generator.py --idea "magical castle on cloud" --style cinematic --mood mysterious
+
+OUTPUT:
+"enchanted castle floating among clouds, cinematic shot, IMAX quality, 
+dramatic lighting, volumetric lighting, deep depth of field, cool tones, 
+mysterious atmosphere, wide angle lens, ray tracing, optimized for 
+Nano Banana Pro"
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. OUTPUT FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+When you run the script, it creates a folder called 'generated_image_prompts'
+with two files for each prompt:
+
+────────────────────────────────────────────────────────────
+FOLDER STRUCTURE:
+generated_image_prompts/
+│
+├── image_prompt_sky_idea_20240101_120000.json      # Full data (JSON)
+└── image_prompt_sky_idea_20240101_120000_prompt.txt # Just the prompt (TXT)
+────────────────────────────────────────────────────────────
+
+WHAT'S IN THE JSON FILE:
+────────────────────────────────────────────────────────────
+{
+  "metadata": {
+    "generated_at": "2024-01-01T12:00:00",
+    "model_type": "pro",
+    "simple_idea": "picture of sky look real"
+  },
+  "prompt": "dramatic sky with wispy clouds...",  # Your main prompt
+  "negative_prompt": "blurry, low quality...",    # What to avoid
+  "parameters": {                                  # Recommended settings
+    "steps": 50,
+    "cfg_scale": 7.5,
+    "width": 1024,
+    "height": 1024
+  }
+}
+
+WHAT'S IN THE TXT FILE:
+────────────────────────────────────────────────────────────
+[MAIN PROMPT]
+dramatic sky with wispy clouds, 8k resolution, highly detailed, 
+photorealistic, landscape photography, golden hour lighting...
+
+[NEGATIVE PROMPT]
+blurry, low quality, distorted, ugly, bad anatomy, watermark...
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8. TIPS FOR BEST RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+────────────────────────────────────────────────────────────
+TIP 1: Be specific but simple
+✓ GOOD: "red sports car on mountain road"
+✓ GOOD: "cute puppy playing in snow"
+✗ BAD: "thing" (too vague)
+✗ BAD: extremely long descriptions (let the script expand it)
+
+────────────────────────────────────────────────────────────
+TIP 2: Use the right model
+• Use --model pro for complex, detailed images
+• Use --model nano2 for faster, simpler generations
+• Pro = better quality, slower
+• Nano2 = faster, good for testing
+
+────────────────────────────────────────────────────────────
+TIP 3: Match style to subject
+• photography → realistic photos (people, nature, products)
+• artistic → paintings, digital art, illustrations
+• cinematic → movie-like scenes, dramatic moments
+
+────────────────────────────────────────────────────────────
+TIP 4: Mood matters
+• serene → calm, peaceful scenes
+• dramatic → intense, action-packed
+• mysterious → fog, shadows, unknown
+• romantic → soft, warm, emotional
+
+────────────────────────────────────────────────────────────
+TIP 5: Lighting makes it real
+• golden hour → warm sunset/sunrise light (best for landscapes)
+• blue hour → cool, moody twilight
+• dramatic lighting → strong contrasts
+• soft diffused light → flattering for portraits
+
+────────────────────────────────────────────────────────────
+TIP 6: Use the negative prompt
+The script automatically generates negative prompts to avoid:
+• Blurry images
+• Bad anatomy
+• Watermarks
+• Distorted features
+• Extra limbs
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+9. TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+────────────────────────────────────────────────────────────
+PROBLEM: "python not found"
+SOLUTION: 
+• Windows: Use 'py' instead of 'python'
+• Mac/Linux: Make sure Python is installed
+• Try: python3 image_prompt_generator.py
+
+────────────────────────────────────────────────────────────
+PROBLEM: "Module not found"
+SOLUTION:
+• Make sure both files are in the same folder
+• Check you're running from correct directory
+• Use: ls (Mac/Linux) or dir (Windows) to see files
+
+────────────────────────────────────────────────────────────
+PROBLEM: Prompt not detailed enough
+SOLUTION:
+• Use --model pro for more details
+• Add more specific words to your idea
+• Example: "sunset" → "beautiful sunset with purple and orange clouds"
+
+────────────────────────────────────────────────────────────
+PROBLEM: Want to save multiple prompts
+SOLUTION:
+• Each run creates new files with timestamps
+• Files never overwrite each other
+• Use --output to name them yourself
+
+────────────────────────────────────────────────────────────
+PROBLEM: Interactive mode not working
+SOLUTION:
+• Make sure to use --interactive flag
+• Example: python image_prompt_generator.py --interactive
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+10. ADVANCED CUSTOMIZATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+If you want to modify how prompts are generated, you can edit
+the image_prompt_generator.py file:
+
+────────────────────────────────────────────────────────────
+CUSTOMIZE QUALITY BOOSTERS (line ~30):
+Look for: self.quality_boosters = [...]
+Add your own terms like: "Academy Award winning", "Vogue cover"
+
+CUSTOMIZE STYLES (line ~45):
+Look for: self.styles = {...}
+Add new categories or styles
+
+CUSTOMIZE LIGHTING (line ~60):
+Look for: self.lighting = [...]
+Add specific lighting conditions
+
+CUSTOMIZE NEGATIVE PROMPTS (line ~185):
+Look for: negative_elements = [...]
+Add things you want to avoid
+
+CUSTOMIZE MODEL PARAMETERS (line ~195):
+Look for: self._get_generation_parameters()
+Change steps, CFG scale, image size
+────────────────────────────────────────────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+QUICK REFERENCE CARD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌──────────────────────────────────────────────────────┐
+│  QUICK COMMANDS                                       │
+├──────────────────────────────────────────────────────┤
+│  # Interactive mode (easiest)                         │
+│  python image_prompt_generator.py --interactive       │
+│                                                       │
+│  # Basic prompt                                        │
+│  python image_prompt_generator.py --idea "cat"        │
+│                                                       │
+│  # Professional photo                                  │
+│  python image_prompt_generator.py --idea "portrait"   │
+│      --style photography --mood serene                │
+│                                                       │
+│  # Movie scene                                         │
+│  python image_prompt_generator.py --idea "explosion"  │
+│      --style cinematic --mood dramatic                │
+│                                                       │
+│  # Save with custom name                               │
+│  python image_prompt_generator.py --idea "dragon"     │
+│      --output my_dragon                                │
+└──────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NEED HELP?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Check this tutorial file
+• Run: python image_prompt_generator.py --help
+• Visit GitHub page for updates
+• Open an issue if you find bugs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Happy Prompt Generating! 🎨
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
